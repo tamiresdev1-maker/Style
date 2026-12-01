@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Style | Loja de Roupas</title>
+
+    <!-- Importação do arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="container header-content">
+
+            <a href="#inicio" class="logo">STYLE<span>.</span></a>
+
+            <!-- Menu de navegação -->
+            <nav id="menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <button class="cart-button" id="open-cart">
+                🛍️ Sacola (<span id="cart-count">0</span>)
+            </button>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Abrir menu">☰</button>
+
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- SEÇÃO INICIAL -->
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+
+                <p class="subtitle">NOVA COLEÇÃO 2026</p>
+
+                <h1>Seu estilo.<br>Suas escolhas.</h1>
+
+                <p>
+                    Vista sua personalidade e descubra peças
+                    que combinam com você.
+                </p>
+
+                <a href="#produtos" class="btn">
+                    Conheça nossa coleção
+                </a>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOBRE -->
+        <section class="about section" id="sobre">
+
+            <div class="container">
+
+                <p class="section-subtitle">QUEM SOMOS</p>
+
+                <h2>Sobre a Style</h2>
+
+                <p class="about-text">
+                    A Style é uma loja de roupas criada para quem
+                    gosta de expressar sua personalidade através
+                    da moda. Nosso objetivo é oferecer peças
+                    modernas, confortáveis e cheias de estilo,
+                    acompanhando as tendências e valorizando
+                    a individualidade de cada pessoa.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- SEÇÃO DE CATEGORIAS -->
+        <section class="categories section">
+
+            <div class="container">
+
+                <p class="section-subtitle">EXPLORE</p>
+
+                <h2>Encontre seu estilo</h2>
+
+                <div class="category-grid">
+
+                    <button class="category-card" data-category="Feminino">
+                        <span>👚</span>
+                        <h3>Feminino</h3>
+                    </button>
+
+                    <button class="category-card" data-category="Masculino">
+                        <span>👕</span>
+                        <h3>Masculino</h3>
+                    </button>
+
+                    <button class="category-card" data-category="Acessórios">
+                        <span>👜</span>
+                        <h3>Acessórios</h3>
+                    </button>
+
+                    <button class="category-card" data-category="Todos">
+                        <span>✨</span>
+                        <h3>Ver tudo</h3>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SEÇÃO DE PRODUTOS -->
+        <section class="products section" id="produtos">
+
+            <div class="container">
+
+                <p class="section-subtitle">NOSSA COLEÇÃO</p>
+
+                <h2>Produtos em destaque</h2>
+
+                <!-- Pesquisa de produtos -->
+                <div class="product-tools">
+
+                    <input
+                        type="text"
+                        id="search"
+                        placeholder="Pesquisar produto..."
+                        aria-label="Pesquisar produtos"
+                    >
+
+                    <select id="filter">
+                        <option value="Todos">Todas as categorias</option>
+                        <option value="Feminino">Feminino</option>
+                        <option value="Masculino">Masculino</option>
+                        <option value="Acessórios">Acessórios</option>
+                    </select>
+
+                </div>
+
+                <!-- Produtos criados pelo JavaScript -->
+                <div class="product-grid" id="product-list"></div>
+
+                <p id="no-products" class="no-products" hidden>
+                    Nenhum produto encontrado.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- SEÇÃO DE NOVIDADES -->
+        <section class="newsletter section">
+
+            <div class="container">
+
+                <h2>Fique por dentro das novidades!</h2>
+
+                <p>
+                    Cadastre seu e-mail e acompanhe nossas
+                    novidades e lançamentos.
+                </p>
+
+                <form id="newsletter-form">
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Seu nome"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        id="customer-email"
+                        placeholder="Seu e-mail"
+                        required
+                    >
+
+                    <button type="submit" class="btn">
+                        Cadastrar
+                    </button>
+
+                </form>
+
+                <p id="form-message" aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+        <!-- SEÇÃO DE CONTATO -->
+        <section class="contact section" id="contato">
+
+            <div class="container">
+
+                <p class="section-subtitle">FALE CONOSCO</p>
+
+                <h2>Entre em contato</h2>
+
+                <p>
+                    Tem alguma dúvida ou sugestão?
+                    Estamos aqui para ajudar!
+                </p>
+
+                <p>📧 contato@style.com.br</p>
+                <p>📱 (11) 99999-9999</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="container">
+
+            <h2>STYLE<span>.</span></h2>
+
+            <p>Moda, personalidade e atitude.</p>
+
+            <p class="copyright">
+                © 2026 Style. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- PAINEL DA SACOLA DE COMPRAS -->
+    <div class="cart-overlay" id="cart-overlay">
+
+        <div class="cart-panel">
+
+            <div class="cart-header">
+
+                <h2>Minha sacola</h2>
+
+                <button id="close-cart" aria-label="Fechar sacola">
+                    ✕
+                </button>
+
+            </div>
+
+            <div id="cart-items"></div>
+
+            <div class="cart-footer">
+
+                <h3>
+                    Total: R$
+                    <span id="cart-total">0,00</span>
+                </h3>
+
+                <button class="btn checkout-button" id="checkout">
+                    Finalizar pedido
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Importação do JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
