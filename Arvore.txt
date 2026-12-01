@@ -1,0 +1,29 @@
+style/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── assets/
+│   │
+│   ├── img/
+│   │   ├── banner.jpg
+│   │   ├── camiseta.jpg
+│   │   ├── jaqueta.jpg
+│   │   ├── bolsa.jpg
+│   │   ├── moletom.jpg
+│   │   ├── blusa.jpg
+│   │   └── oculos.jpg
+│   │
+│   └── icons/
+│       └── favicon.png
+│
+├── README.md
+│
+├── .gitignore
+│
+└── LICENSE
